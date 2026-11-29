@@ -22,7 +22,7 @@ function App() {
         <Link to="/" onClick={closeMenu} className="flex items-center">
           <img
             src="/assets/images/logowhite.png"
-            alt="TR Residence"
+            alt="TR Residences"
             className="h-12 md:h-18 w-auto object-contain"
           />
         </Link>
